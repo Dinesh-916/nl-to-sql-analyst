@@ -1,7 +1,7 @@
 # nl-to-sql-analyst
 # 📊 Natural Language to SQL & Data Analyst Assistant
 
-🔗 **Live Demo:** [Add your Streamlit Cloud URL after deploying below]  
+🔗 **Live Demo:** https://nl-to-sql-analyst-gxtwbsbqegnhxvsc9c6ypq.streamlit.app/ 
 📖 **Visual Walkthrough:** [View DEMO.md](DEMO.md)
 
 ## Overview
